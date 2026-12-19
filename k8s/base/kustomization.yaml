@@ -10,23 +10,23 @@ kind: Kustomization
 # METADADOS
 # ============================================
 metadata:
-  name: fiap-todo-api-base         # Nome da kustomization
+  name: fiap-todo-api-base # Nome da kustomization
 
 # ============================================
 # RECURSOS
 # ============================================
 # Lista de manifests Kubernetes a serem gerenciados
 resources:
-- deployment.yaml                  # Deployment da aplicação
-- service.yaml                     # Service da aplicação
+  - deployment.yaml # Deployment da aplicação
+  - service.yaml # Service da aplicação
 
 # ============================================
 # LABELS COMUNS
 # ============================================
 # Labels aplicadas a todos os recursos
 commonLabels:
-  app: fiap-todo-api               # Identifica a aplicação
-  managed-by: kustomize            # Indica gerenciamento pelo Kustomize
+  app: fiap-todo-api # Identifica a aplicação
+  managed-by: kustomize # Indica gerenciamento pelo Kustomize
 
 # ============================================
 # IMAGENS
@@ -36,6 +36,6 @@ commonLabels:
 # O "name" deve corresponder ao placeholder no deployment.yaml
 # O "newName" é a imagem real no ECR
 images:
-- name: fiap-todo-api              # Nome do placeholder no deployment.yaml
-  newName: 777870534201.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api  # URI real do ECR
-  newTag: latest                   # Tag da imagem (será substituída no CI/CD)
+  - name: fiap-todo-api # Nome do placeholder no deployment.yaml
+    newName: 433399812090.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api # URI real do ECR
+    newTag: latest # Tag da imagem (será substituída no CI/CD)
