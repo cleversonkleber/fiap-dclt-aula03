@@ -54,7 +54,7 @@ const validateTodo = (req, res, next) => {
   const { title, priority, category } = req.body;
 
   if (!title || title.trim().length === 0) {
-    return res.status(400).json({ error: "Title is required" });
+    return res.status(400).json({ error: "Title is requireddd" });
   }
 
   if (priority && !["low", "medium", "high"].includes(priority)) {
